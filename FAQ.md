@@ -5,6 +5,8 @@
 Met dit component kun je het in en uit klappen van een element om meer informatie te krijgen als mensen dit nodig denken te hebben, hierdoor ziet de site er geordend en overzichtelijk eruit. De core functionaliteit is het in en uit klappen van meer informatie.
 
 ## 2. Schets
+<img width="650" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/14c087c9-fa2a-4d69-8ea2-42c186c7a57a">
+
 
 ## 3. Laag 1: `HTML`
 
