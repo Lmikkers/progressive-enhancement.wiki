@@ -1,5 +1,22 @@
 ### Aanpak (per component)
 
+## 1. Beschrijving
+
+Met dit component kun je het in en uit klappen van een element om meer informatie te krijgen als mensen dit nodig denken te hebben, hierdoor ziet de site er geordend en overzichtelijk eruit. De core functionaliteit is het in en uit klappen van meer informatie.
+
+## 2. Schets
+
+## 3. Laag 1: `HTML`
+
+## 4. Laag 2: `CSS`
+
+## 5. Test `CSS`
+
+## 6. Laag 3: Extra `CSS` & `JS`
+
+## 7. Enhanced test
+ 
+Het in en uit klappen van een element om meer informatie te krijgen.
 1. Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen.
 2. Schets het component en de interactie 
 3. Laag 1: Onderzoek welke HTML je voor de _core functionaliteit_ nodig hebt, maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse).
