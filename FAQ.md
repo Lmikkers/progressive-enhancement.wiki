@@ -1,4 +1,5 @@
 ### Aanpak (per component)
+Link naar component: https://lmikkers.github.io/progressive-enhancement/faq.html
 
 ## 1. Beschrijving
 
