@@ -28,10 +28,76 @@ Ik heb voor de core functionaliteit gekeken welke `html` ik nodig heb, zoals hie
 ```
 
 ## 4. Test core functionaliteit
-Ik heb de core html getest op de volgende browsers:
+Ik heb de core html getest op de volgende browsers: Safari, Google Chrome en Firefox. Ik heb de browsers getest via de site: https://live.browserstack.com/dashboard. Op alle browsers ziet het er goed uit en werkt het.
+
+<img width="650" alt="image" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/655553fc-33b6-45ea-8663-88bacb362653">
+
 
 
 ## 5. Laag 2: `CSS`
+Ik heb de `css` toegevoegd, ik hoefde daarvoor niet veel gekke `css` te gebruiken, vooral `nth-of-type` en één keer `display: flex` en voor de rest "normale" `css`.
+
+``` css
+
+details {
+	width: fit-content;
+
+	margin-bottom: 1rem;
+
+	cursor: pointer;
+}
+details div {
+	width: 50%;
+	padding: 1rem;
+	margin: 0;
+	border-radius: 0px 10px 10px 10px;
+}
+details div p {
+	margin: 0;
+}
+details summary {
+	display: flex;
+	gap: .5rem;
+	width: fit-content;
+
+	border: 1px solid #000;
+	border-radius: 10px;
+	padding: 1rem;
+}
+details summary img {
+	width: 1rem;
+	transition: .25s ease-in-out;
+}
+details[open] summary img {
+	transform: rotate(45deg);
+}
+/* style als de detail open is */
+details[open] summary {
+	border: none;
+	border-radius: 10px 10px 0px 0px ;
+}
+details[open]:first-of-type summary {
+	background-color: var(--purple);
+}
+details[open]:nth-of-type(2) summary {
+	background-color: var(--green);
+}
+details[open]:last-of-type summary {
+	background-color: var(--yellow);
+}
+
+/* background van tekst eronder */
+details[open]:first-of-type div {
+	background-color: var(--purple);
+}
+details[open]:nth-of-type(2) div {
+	background-color: var(--green);
+}
+details[open]:last-of-type div {
+	background-color: var(--yellow);
+}                 
+
+```
 
 ## 6. Test `CSS`
 
