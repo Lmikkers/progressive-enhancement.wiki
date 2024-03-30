@@ -100,18 +100,9 @@ details[open]:last-of-type div {
 ```
 
 ## 6. Test `CSS`
+Ik heb deze enhanced versie op verschillende browsers en devices getest. Als browsers heb ik getest op Edge, Firefox, Safari, Opera en Google Chrome. En voor de devices op Mac, Windows en IOS. 
+
+Op alle browsers werkt het en ziet het eruit zoals het eruit hoort te zien.
 
 ## 7. Laag 3: Extra `CSS` & `JS`
-
-## 8. Enhanced test
- 
-Het in en uit klappen van een element om meer informatie te krijgen.
-1. Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen.
-2. Schets het component en de interactie 
-3. Laag 1: Onderzoek welke HTML je voor de _core functionaliteit_ nodig hebt, maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse).
-4. Test deze HTML versie op verschillende browsers en devices.
-5. Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en `@supports`.
-6. Test deze “enhanced” versie op verschillende browsers en devices.
-7. Laag 3 en verder: Voeg eventueel meer CSS & JS toe, aan de hand van MDN, CanIUse, `@supports` en feature detection.
-8. Test deze “enhanced” versie(s) op verschillende browsers en devices.
-9. Documenteer je experiment.
+Ik heb geen extra `css` & `js` toegevoegd.
