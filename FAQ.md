@@ -105,9 +105,9 @@ Ik heb deze enhanced versie op verschillende browsers en devices getest. Als bro
 
 Op alle browsers werkt het en ziet het eruit zoals het eruit hoort te zien.
 
-<img width="350" alt="Scherm­afbeelding 2024-03-30 om 17 17 35" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/565f0dc5-71e6-4918-87f4-76c77d452875">
-<img width="350" alt="Scherm­afbeelding 2024-03-30 om 17 17 09" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/21a6b6a5-253b-486f-8e39-abf1858760ae">
-<img width="350" alt="Scherm­afbeelding 2024-03-30 om 17 16 42" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/42cc7ac2-0a51-4150-b557-7095aede9ee6">
+<img width="450" alt="Scherm­afbeelding 2024-03-30 om 17 17 35" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/565f0dc5-71e6-4918-87f4-76c77d452875">
+<img width="450" alt="Scherm­afbeelding 2024-03-30 om 17 17 09" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/21a6b6a5-253b-486f-8e39-abf1858760ae">
+<img width="450" alt="Scherm­afbeelding 2024-03-30 om 17 16 42" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/42cc7ac2-0a51-4150-b557-7095aede9ee6">
 
 
 ## 7. Laag 3: Extra `CSS` & `JS`
