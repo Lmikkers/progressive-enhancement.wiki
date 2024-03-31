@@ -8,9 +8,104 @@ Link naar component: https://lmikkers.github.io/progressive-enhancement/tabs.htm
 
 
 ## 3. Laag 1 `HTML`
-... 
+Ik heb de tabbladen in een `ul li` gezet met een `a` eromheen, met een `:target` link naar de info van de tabs. Bij de meeste heb ik de `id` op de `ol` gezet maar op de laatste heb ik er een `div` omheen gezet om het met elkaar te verbinden. Dit is de basic `html` zonder `css`, als ik `css` ga toevoegen ga ik kijken of ik het met deze `html` ga doen, of nog `divs` om de `ol` ga zetten.
 
 ``` html
+
+<!-- Content -->
+<ul>		
+	<li><a href="#docentent">Docenten</a></li>
+	<li><a href="#sprints">Sprints</a></li>
+	<li><a href="#Gedragscriteria">Gedragscriteria</a></li>
+	<li><a href="#openAvond">Open avond</a></li>
+</ul>
+
+<ol id="docenten">
+	<li>Berat Zekaj</li>
+	<li>Charley Muhren</li>
+	<li>Cyd Stumpel</li>
+	<li>Dorien Drees</li>
+	<li>Joost Faber</li>
+	<li>Justus Sturkenboom</li>
+	<li>Koop Reijnders</li>
+	<li>Krijn Hoetmer</li>
+	<li>Sanne 't Hooft</li>
+	<li>Suus ten Voorde</li>
+</ol>
+
+<ol id="sprints">
+	<li>Your Tribe</li>
+	<li>The Client</li>
+	<li>All Human</li>
+	<li>Look and Feel</li>
+	<li>Fix the Flow</li>
+	<li>The Startup</li>
+	<li>Connect Your Tribe</li>
+	<li>Server-Side Rendering</li>
+	<li>The Web is for Everyone</li>
+	<li>Performance Matters</li>
+	<li>Connecting People</li>
+	<li>Proof of Concept</li>
+	<li>Your Tribe for Life</li>
+	<li>Lose Your Head</li>
+	<li>Choices, Choices</li>
+	<li>Don't Repeat Yourself</li>
+	<li>Back to Static</li>
+	<li>Let's JAM</li>
+	<li>Free Space</li>
+	<li>Final Sprint</li>
+</ol>
+
+<ol id="Gedragscriteria">
+	<li>Methodisch handelen
+		<ol>
+			<li>Kiest binnen projecten passende fases van de development-lifecycle.</li>
+			<li>Combineert aangeboden principes en conventies op het gebied van frontend design en development.</li>
+			<li>Houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.</li>
+		</ol>
+	</li>
+	<li>Samenwerken
+		<ol>
+			<li>Werkt in teams, vraagt begeleiding waar nodig en geeft feedback aan teamleden.</li>
+			<li>Draagt verantwoording voor eigen resultaten, verwerkt ontvangen feedback en wijst teamleden op hun verantwoording.</li>
+			<li>Identificeert diversiteit binnen teams en handelt respectvol naar anderen.</li>
+		</ol>
+	</li>
+	<li>Communiceren
+		<ol>
+			<li>Luistert en vraagt door, neemt wat een ander zegt serieus.</li>
+			<li>Kan ontwerpkeuzes, eigen ideeën en producten begrijpelijk overbrengen aan belanghebbenden.</li>
+			<li>Documenteert op professionele wijze en houdt voortgang bij.</li>
+		</ol>
+	</li>
+	<li>Probleemoplossend vermogen
+		<ol>
+			<li>Analyseert een vraag, signaleert knelpunten en volgt de aangeboden oplossingsrichting.</li>
+			<li>Schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen.</li>
+			<li>Bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases.</li>
+		</ol>
+	</li>
+	<li>Lerend vermogen
+		<ol>
+			<li>Volgt aangeboden internationale ontwikkelingen in het vakgebied.</li>
+			<li>Maakt aangeboden en zelf gevonden materie eigen en gebruikt dit bij leertaken, deelt ervaring binnen de squad.</li>
+			<li>Kent eigen capaciteiten en beperkingen, vergelijkt dit met het vermogen van anderen en maakt dit bespreekbaar.</li>
+		</ol>
+	</li>
+</ol>
+
+<div id="openAvond">
+	<p>Open avond 16 april</p>
+	<p>Op de open dag proef je de sfeer en ontdek je hoe het is om aan de HvA te studeren. Je maakt kennis met studenten en docenten van de opleiding.</p>
+	<p>Stel je vragen over studiekeuze, studeren met een functiebeperking en toelating op het studiekeuzeplein. Heb je nog vragen over de opleiding? We staan tijdens de open dag/avond klaar om al jouw vragen te beantwoorden.</p>
+</div>
+
+<details open>
+	<summary>Demo video</summary>
+	<video src="assets/tabs.mp4" width="1298" height="505" controls muted autoplay loop>
+		<a href="assets/tabs.mp4">assets/tabs.mp4</a>
+	</video>
+</details>
 
 ```
 ## 4. Test `HTML`
