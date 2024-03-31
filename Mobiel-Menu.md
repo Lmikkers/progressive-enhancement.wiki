@@ -8,6 +8,7 @@ Link naar component: https://lmikkers.github.io/progressive-enhancement/menu.htm
 
 
 ## 3. Laag 1 `HTML`
+Voor de core functionaliteit heb je alleen de volgende HTML nodig:
 
 ``` html
 
