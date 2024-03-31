@@ -1,6 +1,8 @@
 ## 1. Beschrijving
 Door op menu(hamburger) te drukken dat er een hamburger menu ter voorschijn komt.
 
+Link naar component: https://lmikkers.github.io/progressive-enhancement/menu.html
+
 ## 2. Schets
 <img width="650" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/7a9818fa-2125-4ebf-926d-b83420be292e">
 
