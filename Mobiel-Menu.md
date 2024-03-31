@@ -38,6 +38,7 @@ Ik heb op de browserstack website gecontroleerd of deze html versie werkt op ver
 <img width="650" alt="image" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/866746af-384e-4593-9a9b-98bc2368128e">
 
 ## 5. Laag 2 `CSS`
+Ik heb de basis css toegevoegd voor de styling. Ik heb gebruikt gemaakt van `:target`, zodat wanneer ik op de button "menu" klik, gaat hij naar target: `#mobielMenu`, waardoor ik de nav met die `id` kan stylen met `:target`. Verder heb ik de nav een `transform: translateX()` gegeven, zodat ik hier een transition aan kan geven. Ik deed dit eerst met `left`, maar daardoor kreeg ik geen mooie transition.
 
 ``` css
 
@@ -47,13 +48,20 @@ Ik heb op de browserstack website gecontroleerd of deze html versie werkt op ver
 	padding: 0;
 	box-sizing: border-box	;
 }
-nav:target {
+nav {
 	position: fixed;
 	top: 0;
+
+	transform: translateX(-100%);
 	background-color: var(--green);
+
 	min-width: 18rem;
-	width: 40vw;
 	height: 100vh;
+
+	transition: transform 300ms ease-in-out;
+}
+nav:target {
+	transform: translateX(0);
 }
 nav ul {
 	list-style: none;
