@@ -131,6 +131,11 @@ function bodyLighter() {
 
 
 ## 8. Test Enhanced
+Via browser stack heb ik verschillende browser getest en werkt het op die browsers, zoals Firefox, Google Chrome, Safari en Samsung internet.
+
+<img width="450" alt="Scherm­afbeelding 2024-03-31 om 14 18 12" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/09d55d6e-5672-4d30-a0df-25c61b4da6ad">
+<img width="450" alt="Scherm­afbeelding 2024-03-31 om 14 17 47" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/8588869a-aaaf-41dc-96fe-b7590bd18988">
+
 
 
 
