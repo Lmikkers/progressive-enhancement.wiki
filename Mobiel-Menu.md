@@ -95,15 +95,39 @@ Ik gebruik in mijn `css` `has()`, ik zag dat dit niet altijd goed werkt op Andro
 
 
 ## 7. Extra `CSS` & `JS`
-Voor extra `css` & `js`, ga ik toevoegen dat de achtergrond wat donkerder wordt, net als het voorbeeld.
+Voor extra `css` & `js`, ga ik toevoegen dat de achtergrond wat donkerder wordt, net als het voorbeeld. Het is me gelukt, maar alleen als je op de menu en close button klikt, niet wanneer je ernaast klikt helaas.
 
 
-1. Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen.
-2. Schets het component en de interactie 
-3. Laag 1: Onderzoek welke HTML je voor de _core functionaliteit_ nodig hebt, maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse).
-4. Test deze HTML versie op verschillende browsers en devices.
-5. Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en `@supports`.
-6. Test deze “enhanced” versie op verschillende browsers en devices.
-7. Laag 3 en verder: Voeg eventueel meer CSS & JS toe, aan de hand van MDN, CanIUse, `@supports` en feature detection.
+``` js
+/* Hint: dit component kan volledig met CSS, maar met JS kun je 'm helemaal afmaken */
+var menuKnop = document.getElementById("menuKnop");
+var main = document.querySelector('main');
+var overlay = document.querySelector(".overlay");
+
+var closeKnop = document.querySelector('.close');
+
+
+menuKnop.addEventListener('click', bodyDarker);
+
+function bodyDarker() {
+	console.log('klikt op menu > body darker')
+
+	main.classList.toggle('active')
+}
+
+closeKnop.addEventListener('click', bodyLighter);
+
+function bodyLighter() {
+	console.log('klikt op close > body lighter')
+
+	main.classList.remove('active')
+}
+
+```
+
+## 8. Test Enhanced
+
+
+
 8. Test deze “enhanced” versie(s) op verschillende browsers en devices.
 9. Documenteer je experiment.
