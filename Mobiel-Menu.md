@@ -125,6 +125,11 @@ function bodyLighter() {
 
 ```
 
+<img width="450" alt="Scherm­afbeelding 2024-03-31 om 14 12 40" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/9b401003-1acd-4a67-8967-6387c06a5787">
+<img width="450" alt="Scherm­afbeelding 2024-03-31 om 14 12 49" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/74e07dca-0601-4873-96f4-3ce0521bc961">
+
+
+
 ## 8. Test Enhanced
 
 
