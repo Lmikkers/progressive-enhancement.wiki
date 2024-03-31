@@ -9,6 +9,29 @@ Link naar component: https://lmikkers.github.io/progressive-enhancement/menu.htm
 
 ## 3. Laag 1 `HTML`
 
+``` html
+
+<h1>Mobiel menu</h1>
+
+<!-- Hint: Wat heb je nodig, als je op een klein scherm naar het menu wilt? -->
+<a class="fdnd-button" href="#">Menu</a>
+
+<nav>
+	<ul>
+		<li><a href="index.html">Home</a></li>
+		<li><a href="faq.html">Veelgestelde vragen</a></li>
+		<li><a href="switch.html">Switch control</a></li>
+		<li><a href="menu.html">Mobiel menu</a></li>
+		<li><a href="rating.html">Rating</a></li>
+		<li><a href="carrousel.html">Carrousel</a></li>
+		<li><a href="pickers.html">Favorieten picker</a></li>
+		<li><a href="tabs.html">Tabbladen</a></li>
+		<li><a href="file.html">File image upload met preview</a></li>
+	</ul>
+</nav>
+
+```
+
 
 1. Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen.
 2. Schets het component en de interactie 
