@@ -1,9 +1,11 @@
-## Beschrijving
-...
+## 1. Beschrijving
+Door op menu(hamburger) te drukken dat er een hamburger menu ter voorschijn komt.
 
 ## 2. Schets
 <img width="650" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/7a9818fa-2125-4ebf-926d-b83420be292e">
 
+
+## 3. Onderzoek HTML
 
 1. Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen.
 2. Schets het component en de interactie 
