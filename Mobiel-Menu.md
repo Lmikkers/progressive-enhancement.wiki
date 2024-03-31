@@ -84,7 +84,7 @@ nav ul li a:hover {
 
 ```
 
-## Laag 6 Test `CSS`
+## 6. Laag 6 Test `CSS`
 Ik gebruik in mijn `css` `has()`, ik zag dat dit niet altijd goed werkt op Android browser, dus had ik hier naar gekeken. Het werkt op de nieuwe versies wel, maar op een oudere tablet zie ik dat het ook werkt (text-align: right, van de close icon)
 <img width="650" alt="Scherm­afbeelding 2024-03-31 om 13 10 23" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/adf71026-4e36-4396-a391-7c6b70915a1a">
 
@@ -94,6 +94,8 @@ Ik gebruik in mijn `css` `has()`, ik zag dat dit niet altijd goed werkt op Andro
 <img width="450" alt="image" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/6bb5e204-e4ea-4083-a0e0-ffd8b0c354d8">
 
 
+## 7. Extra `CSS` & `JS`
+Voor extra `css` & `js`, ga ik toevoegen dat de achtergrond wat donkerder wordt, net als het voorbeeld.
 
 
 1. Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen.
