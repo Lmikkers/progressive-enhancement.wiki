@@ -8,16 +8,16 @@ Link naar component: https://lmikkers.github.io/progressive-enhancement/menu.htm
 
 
 ## 3. Laag 1 `HTML`
-Voor de core functionaliteit heb je alleen onderstaande `html` nodig, met een button en nav als menu. Ik heb op "CanIuse" gekeken en daar kwam uit dat `nav` en de andere `html` overal op werkt.
+Voor de core functionaliteit heb je alleen onderstaande `html` nodig, met een button en nav als menu. Ik heb op "CanIuse" gekeken en daar kwam uit dat `nav` en de andere `html` overal op werkt. De `a` button heeft een target link `#mobielMenu`, deze gaat naar de `nav id="mobielMenu"` 
 
 ``` html
 
 <h1>Mobiel menu</h1>
 
 <!-- Hint: Wat heb je nodig, als je op een klein scherm naar het menu wilt? -->
-<a class="fdnd-button" href="#">Menu</a>
+<a class="fdnd-button" href="#mobielMenu">Menu</a>
 
-<nav>
+<nav id="mobielMenu">
 	<ul>
 		<li><a href="index.html">Home</a></li>
 		<li><a href="faq.html">Veelgestelde vragen</a></li>
