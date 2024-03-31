@@ -85,11 +85,14 @@ nav ul li a:hover {
 ```
 
 ## Laag 6 Test `CSS`
-Ik gebruik in mijn `css` `has()`, ik zag dat dit niet altijd goed werkt op Android browser, dus had ik hier naar gekeken. Het werkt op de nieuwe versies wel, maar op de oude... 
+Ik gebruik in mijn `css` `has()`, ik zag dat dit niet altijd goed werkt op Android browser, dus had ik hier naar gekeken. Het werkt op de nieuwe versies wel, maar op een oudere tablet zie ik dat het ook werkt (text-align: right, van de close icon)
 <img width="650" alt="Scherm­afbeelding 2024-03-31 om 13 10 23" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/adf71026-4e36-4396-a391-7c6b70915a1a">
 
-<img width="312" alt="Scherm­afbeelding 2024-03-31 om 13 16 06" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/50c54e51-1c72-47d9-ab38-002e3bafbe05">
-<img width="321" alt="Scherm­afbeelding 2024-03-31 om 13 16 01" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/a5b07ea6-5722-484c-869b-a5cddb895c22">
+<img width="350" alt="Scherm­afbeelding 2024-03-31 om 13 16 06" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/50c54e51-1c72-47d9-ab38-002e3bafbe05">
+<img width="350" alt="Scherm­afbeelding 2024-03-31 om 13 16 01" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/a5b07ea6-5722-484c-869b-a5cddb895c22">
+
+<img width="450" alt="image" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/6bb5e204-e4ea-4083-a0e0-ffd8b0c354d8">
+
 
 
 
