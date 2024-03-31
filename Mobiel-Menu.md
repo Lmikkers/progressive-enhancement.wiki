@@ -32,7 +32,12 @@ Voor de core functionaliteit heb je alleen onderstaande `html` nodig, met een bu
 </nav>
 
 ```
+## 4. Test `HTML`
+Ik heb op de browserstack website gecontroleerd of deze html versie werkt op verschillende browser en devices en het werkt. 
 
+<img width="650" alt="image" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/866746af-384e-4593-9a9b-98bc2368128e">
+
+## 5. Laag 2 `CSS`
 
 1. Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen.
 2. Schets het component en de interactie 
