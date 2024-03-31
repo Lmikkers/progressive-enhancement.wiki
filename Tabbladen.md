@@ -109,9 +109,9 @@ Ik heb de tabbladen in een `ul li` gezet met een `a` eromheen, met een `:target`
 
 ```
 ## 4. Test `HTML`
-...
+Ik heb het in verschillende browsers getest via browserstack en het werkt op de browsers.
 
-<img width="650" alt="image" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/866746af-384e-4593-9a9b-98bc2368128e">
+<img width="650" alt="image" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/1263140b-4332-4396-adde-97762971102b">
 
 ## 5. Laag 2 `CSS`
 ...
