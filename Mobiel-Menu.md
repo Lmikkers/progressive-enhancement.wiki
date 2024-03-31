@@ -8,7 +8,7 @@ Link naar component: https://lmikkers.github.io/progressive-enhancement/menu.htm
 
 
 ## 3. Laag 1 `HTML`
-Voor de core functionaliteit heb je alleen de volgende HTML nodig:
+Voor de core functionaliteit heb je alleen onderstaande `html` nodig, met een button en nav als menu. Ik heb op "CanIuse" gekeken en daar kwam uit dat `nav` en de andere `html` overal op werkt.
 
 ``` html
 
