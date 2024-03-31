@@ -100,13 +100,6 @@ Ik heb de tabbladen in een `ul li` gezet met een `a` eromheen, met een `:target`
 	<p>Stel je vragen over studiekeuze, studeren met een functiebeperking en toelating op het studiekeuzeplein. Heb je nog vragen over de opleiding? We staan tijdens de open dag/avond klaar om al jouw vragen te beantwoorden.</p>
 </div>
 
-<details open>
-	<summary>Demo video</summary>
-	<video src="assets/tabs.mp4" width="1298" height="505" controls muted autoplay loop>
-		<a href="assets/tabs.mp4">assets/tabs.mp4</a>
-	</video>
-</details>
-
 ```
 ## 4. Test `HTML`
 Ik heb het in verschillende browsers getest via browserstack en het werkt op de browsers.
@@ -114,10 +107,50 @@ Ik heb het in verschillende browsers getest via browserstack en het werkt op de 
 <img width="650" alt="image" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/1263140b-4332-4396-adde-97762971102b">
 
 ## 5. Laag 2 `CSS`
-...
+Ik heb de basis `css` toegevoegd, het lukte me niet om de actieve tab een `border` te geven, maar dit wil ik oplossen bij de extra `css & js`, want dat is nog niet perse nodig voor de core functionaliteit. Ik heb voor nu dat je op de tab drukt en dat je dan de content ziet die erbij hoort.
 
 ``` css
 
+ul.tabs {
+	list-style: none;
+	display: flex;
+	flex-direction: row;
+}
+ul.tabs li {
+	padding: 1rem 0;
+}
+.tabs a {
+	background-color: #fff;
+	text-decoration: none;
+	font-weight: bold;
+	padding: 1.15rem;
+	border: unset;
+	border-bottom: 1px solid var(--blue);
+}
+.tabs a:hover {
+	text-decoration: underline;
+}
+ul.tabs a:active,
+.tabs a[href]:target {
+	background-color: red;
+	border: 1px solid var(--blue);
+	border-bottom: 0;
+	border-radius: 10px 10px 0px 0px;
+}
+
+
+div {
+	width: 100%;
+	padding: 2rem 2.5rem;
+
+	border: 1px solid;
+	border-radius: 0px 0px 10px 10px;
+
+	display: none;
+}
+div:target {
+	display: block;
+}
 
 ```
 
