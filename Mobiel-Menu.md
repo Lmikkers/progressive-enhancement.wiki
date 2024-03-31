@@ -39,6 +39,50 @@ Ik heb op de browserstack website gecontroleerd of deze html versie werkt op ver
 
 ## 5. Laag 2 `CSS`
 
+``` css
+
+/* Hint: kijk eens naar :target */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box	;
+}
+nav:target {
+	position: fixed;
+	top: 0;
+	background-color: var(--green);
+	min-width: 18rem;
+	width: 40vw;
+	height: 100vh;
+}
+nav ul {
+	list-style: none;
+}
+nav a {
+	display: inline-block;
+	width: 100%;
+	padding: 1rem;
+
+	font-weight: bold;
+	text-decoration: none;
+}
+nav a:has(svg) {
+	text-align: right;
+}
+nav ul li a:hover {
+	color: var(--green);
+	background-color: var(--blue);
+}
+
+```
+
+<img width="650" alt="Scherm­afbeelding 2024-03-31 om 13 10 23" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/adf71026-4e36-4396-a391-7c6b70915a1a">
+
+<img width="312" alt="Scherm­afbeelding 2024-03-31 om 13 16 06" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/50c54e51-1c72-47d9-ab38-002e3bafbe05">
+<img width="321" alt="Scherm­afbeelding 2024-03-31 om 13 16 01" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/a5b07ea6-5722-484c-869b-a5cddb895c22">
+
+
+
 1. Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen.
 2. Schets het component en de interactie 
 3. Laag 1: Onderzoek welke HTML je voor de _core functionaliteit_ nodig hebt, maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse).
