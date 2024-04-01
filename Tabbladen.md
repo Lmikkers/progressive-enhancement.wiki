@@ -155,7 +155,10 @@ div:target {
 ```
 
 ## 6. Laag 6 Test `CSS`
-...
+Ik heb het in Google Chrome, Firefox, Opera en Safari getest en het werk, zoals het moet werken.
+
+<img width="450" alt="Scherm­afbeelding 2024-04-01 om 22 24 00" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/4e07cd1d-c2c6-4c10-b580-9acf066d0a42">
+<img width="450" alt="Scherm­afbeelding 2024-04-01 om 22 23 11" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/b3be153d-3c04-4697-8dab-9ccb03cde95b">
 
 
 ## 7. Extra `CSS` & `JS`
