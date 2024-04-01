@@ -166,7 +166,7 @@ Ik heb het in verschillende browsers en devices getest en op alle werkt het, all
 
 
 ## 7. Extra `CSS` & `JS`
-...
+Voor de extra `js & css` ga ik ervoor zorgen dat de actieve tab, dat die een style krijgt dat je ziet dat die actief is. Dit ga ik proberen op te lossen met `js`, door een active class mee te geven.
 
 
 
