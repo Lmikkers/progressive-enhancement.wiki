@@ -173,7 +173,7 @@ Voor de extra `js & css` ga ik ervoor zorgen dat de actieve tab, dat die een sty
 Ik heb het kunnen maken met `js`, door een active class te geven.
 
 ``` js
-
+// zorgt ervoor dat je JavaScript alleen wordt uitgevoerd nadat alle HTML-content van de pagina is geladen
 document.addEventListener("DOMContentLoaded", function() {
 
 	var tabLinks = document.querySelectorAll(".tabs a");
