@@ -168,6 +168,34 @@ Ik heb het in verschillende browsers en devices getest en op alle werkt het, all
 ## 7. Extra `CSS` & `JS`
 Voor de extra `js & css` ga ik ervoor zorgen dat de actieve tab, dat die een style krijgt dat je ziet dat die actief is. Dit ga ik proberen op te lossen met `js`, door een active class mee te geven.
 
+<img width="450" alt="image" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/dc702dd9-f4d0-4d07-827a-d5f70336ecd0">
+
+Ik heb het kunnen maken met `js`, door een active class te geven.
+
+``` js
+
+document.addEventListener("DOMContentLoaded", function() {
+
+	var tabLinks = document.querySelectorAll(".tabs a");
+
+	tabLinks.forEach(function(tabLink) {
+
+		tabLink.addEventListener("click", function(event) {
+			// Verwijder de active-klasse van alle tablinks
+			tabLinks.forEach(function(link) {
+				link.classList.remove("active");
+			});
+
+			// Voeg de active-klasse toe aan de geklikte tablink
+			tabLink.classList.add("active");
+		});
+
+	});
+});
+
+
+```
+
 
 
 ## 8. Test Enhanced
