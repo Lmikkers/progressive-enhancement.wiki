@@ -155,10 +155,14 @@ div:target {
 ```
 
 ## 6. Laag 6 Test `CSS`
-Ik heb het in Google Chrome, Firefox, Opera en Safari getest en het werk, zoals het moet werken.
+Ik heb het in verschillende browsers en devices getest en op alle werkt het, alleen op Android, doet de `font-size` een beetje gek, soms groot en soms klein.
 
 <img width="450" alt="Scherm­afbeelding 2024-04-01 om 22 24 00" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/4e07cd1d-c2c6-4c10-b580-9acf066d0a42">
 <img width="450" alt="Scherm­afbeelding 2024-04-01 om 22 23 11" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/b3be153d-3c04-4697-8dab-9ccb03cde95b">
+
+<img width="450" alt="Scherm­afbeelding 2024-04-01 om 22 29 51" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/daffc685-e8d3-43f5-b5f6-faddf0d92941">
+<img width="450" alt="Scherm­afbeelding 2024-04-01 om 22 29 12" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/1063222b-db7e-4132-865e-95825f30be68">
+
 
 
 ## 7. Extra `CSS` & `JS`
