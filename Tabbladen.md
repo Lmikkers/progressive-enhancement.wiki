@@ -4,11 +4,13 @@ Met tabbladen kun je door op verschillende tabs te klikken, meer content zien di
 Link naar component: https://lmikkers.github.io/progressive-enhancement/tabs.html
 
 ## 2. Schets
-...
+<img width="650" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/7533dccb-9250-420f-a7df-64c475dd1f4c">
 
 
 ## 3. Laag 1 `HTML`
-Ik heb de tabbladen in een `ul li` gezet met een `a` eromheen, met een `:target` link naar de info van de tabs. Bij de meeste heb ik de `id` op de `ol` gezet maar op de laatste heb ik er een `div` omheen gezet om het met elkaar te verbinden. Dit is de basic `html` zonder `css`, als ik `css` ga toevoegen ga ik kijken of ik het met deze `html` ga doen, of nog `divs` om de `ol` ga zetten.
+Ik heb de tabbladen in een `ul li` gezet met een `a` eromheen, met een `:target` link naar de info van de tabs. Bij de meeste heb ik de `id` op de `ol` gezet maar op de laatste heb ik er een `div` omheen gezet om het met elkaar te verbinden. Dit is de basic `html` zonder `css`, als ik `css` ga toevoegen ga ik kijken of ik het met deze `html` ga doen, of nog `divs` om de `ol` ga zetten. 
+
+Ik heb er uiteindelijk `divs`, omheen gezet, dit was beter met de styling kwam ik achter.
 
 ``` html
 
