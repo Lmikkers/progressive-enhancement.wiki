@@ -2,6 +2,12 @@
 
 Het doel van deze opdracht is te leren hoe je een website kan ontwerpen en maken met behulp van _Progressive Enhancement_ zodat het voor iedereen toegankelijk is.
 
+De drie componenten die ik heb gemaakt:
+
+1. [FAQ](https://github.com/Lmikkers/progressive-enhancement/wiki/FAQ)
+2. [Mobiel menu](https://github.com/Lmikkers/progressive-enhancement/wiki/Mobiel-Menu)
+3. [Tabbladen](https://github.com/Lmikkers/progressive-enhancement/wiki/Tabbladen)
+
 ## Criteria
 
 Deze opdracht is done als:
