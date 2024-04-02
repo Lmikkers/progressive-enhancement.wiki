@@ -143,4 +143,13 @@ Via browser stack heb ik verschillende browser getest en werkt het op die browse
 ## 8. Ipod test in de klas
 Het menu werkt wel, maar gaat door de tekst heen, hij pakt de style niet van `:target`. 
 
+Ik moest onderstaande `meta viewport`, toevoegen en nu werkt de font-size wel goed op mobiele devices. Dit miste nog in de `html` code
+```html 
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+
+
+
 <img width="650" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/377363cc-fd48-4a62-a74e-8f2ba74e27ff">
