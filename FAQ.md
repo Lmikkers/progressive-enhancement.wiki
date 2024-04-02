@@ -114,6 +114,8 @@ Op alle browsers werkt het en ziet het eruit zoals het eruit hoort te zien.
 Ik heb geen extra `css` & `js` toegevoegd.
 
 ## 8. Ipod test in de klas
+Hij werkt op de Ipod, alleen het ziet er iets anders uit. Hij laat de kleuren niet zien en geeft de list-style-type weer die die eerst had. Verder werkt het wel, dus de core functionality is goed.
+
 <img width="650" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/0b54c308-28c4-4520-b2d9-f2f15b264e42">
 
 
