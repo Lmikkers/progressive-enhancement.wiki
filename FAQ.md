@@ -112,3 +112,9 @@ Op alle browsers werkt het en ziet het eruit zoals het eruit hoort te zien.
 
 ## 7. Laag 3: Extra `CSS` & `JS`
 Ik heb geen extra `css` & `js` toegevoegd.
+
+## 8. Ipod test in de klas
+<img width="650" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/0b54c308-28c4-4520-b2d9-f2f15b264e42">
+
+
+
