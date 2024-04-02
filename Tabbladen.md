@@ -204,3 +204,10 @@ document.addEventListener("DOMContentLoaded", function() {
 ## 8. Test Enhanced
 ... Test deze “enhanced” versie(s) op verschillende browsers en devices.
 -->
+
+## 8. Ipod test in de klas
+Het ziet er niet uit als tabbladen, maar hij laat de content wel pas zien, wanneer je op het linkje klikt.
+
+<img width="650" src="https://github.com/Lmikkers/progressive-enhancement/assets/94455811/133f2611-9bca-4aef-a653-c752ebe399ce">
+
+
