@@ -29,14 +29,3 @@ Ieder teamlid werkt minimaal 2 componenten uit.
 * [It All Starts with a Humble `<textarea>`](https://24ways.org/2019/it-all-starts-with-a-humble-textarea/)
 * [Making a Better Custom Select Element](https://24ways.org/2019/making-a-better-custom-select-element/)
 * [Progressive Enhancement and Data Visualizations](https://css-tricks.com/progressive-enhancement-data-visualizations/)
-
-
-
-## Criteria
-
-Deze opdracht is done als:
-
-- [ ] Je hebt minstens drie interactie componenten uitgewerkt en gedocumenteerd
-- [ ] De breakdownschetsen zijn opgenomen in je wiki
-- [ ] Bij elke schets staat een korte uitleg van de code
-- [ ] Je werk is te bekijken via GitHub Pages
