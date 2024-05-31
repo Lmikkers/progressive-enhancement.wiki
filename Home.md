@@ -21,5 +21,5 @@ Deze opdracht is done als:
 
 ## Opdracht sprint 11
 
-* 
-* 
+1. (FAQ Pleasurable)[https://github.com/Lmikkers/progressive-enhancement/wiki/S11:-FAQ-Pleasurable-maken]
+2. (Formulier pleasurable)[https://github.com/Lmikkers/progressive-enhancement/wiki/S11:-Formulier]
