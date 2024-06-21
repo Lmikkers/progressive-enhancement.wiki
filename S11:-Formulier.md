@@ -145,7 +145,7 @@ Ik ben daarna gaan kijken wat voor `css` ik wil toevoegen, de huisstijl en verde
 
 Ook heb ik de `html` wat aangepast, met classen, ook classes die al bestonden in mijn project.
 
-Updated `HTML` met classes:
+> Updated `HTML` met classes:
 
 ``` html
 <form id="aanmeldForm" method="POST" action="/succes" >
@@ -168,7 +168,6 @@ Updated `HTML` met classes:
             </div>
         </div>
         
-
         <label class="req" for="email">E-mail</label>
         <input type="email" name="email" id="email" placeholder="naam@email.com" required>
 
@@ -268,10 +267,69 @@ Updated `HTML` met classes:
 </form>
 
 ```
-```
+
 
 ``` css
+/* Form Colors */
+:root {
+    --validColor: #43dd93;
+    --invalidColor: #e25f41;
+}
 
-
+/* FORMULIER PAGINA */
+/* op display none voor de formulier steps */
+fieldset {
+    position: relative;
+    display: none;
+    flex-direction: column;
+    border: none;
+    font-size: 1em;
+    padding: 1rem 0;
+}
+/* wanneer class visible krijgt > veranderd de display naar flex */
+fieldset.visible {
+    display: flex;
+}
+fieldset:valid::before {
+    /* content: "✅"; */
+    content: "👍";
+    position: absolute;
+    top: 2rem;
+    right: 0;
+    font-size: 3rem;
+}
+fieldset:valid legend {
+    color: var(--validColor);
+}  
+#aanmeldForm input:required:valid,
+#aanmeldForm textarea:valid,
+#aanmeldForm select:valid {
+    border: 2px solid var(--validColor);
+}
+form button.btnNext,
+form button.btnBack  {
+    align-self: flex-end;
+    width: max-content;
+}
+fieldset:valid button.btnNext {
+    background-color: var(--validColor);
+    transition: .25s;
+}
+fieldset:valid button.btnNext:hover {
+   scale: 1.05;
+}
+fieldset:valid .smallTitle span {
+    font-weight: 400;
+    color: var(--validColor);
+}
+fieldset:valid button {
+    background: var(--validColor)
+}
+.containerButtons {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+/* END FORMULIER  */
 ```
 
