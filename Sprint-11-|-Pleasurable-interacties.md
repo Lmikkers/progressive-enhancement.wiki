@@ -16,5 +16,3 @@ Deze interactie komt uit mijn project, dus kan ik dit daarvoor gebruiken. Om het
 https://github.com/TygoWolven/Sprint11-Pleasurable-UI/assets/94455811/933acb45-8560-44f1-a363-b5fbf9bfad3d
 
 ***
-
-## nog iets
