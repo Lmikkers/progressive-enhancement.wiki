@@ -18,5 +18,8 @@
 Voor de Hallen Amsterdam, moet een formulier komen. Dit wil ik natuurlijk werkend voor iedereen, dus wil ik dit maken d.m.v. `progressive enhancement` en het daarna pleasurable maken. Het formulier is opgedeeld in 3 delen, dit ga ik doen door `<fieldset>` te gebruiken.
 
 ## 2: Schets
-
+Ik heb ervoor gekozen om het formulier op te delen in 3 secties (`fieldset`), zodat dit voor de gebruiker overzichtelijker is. Door gebruik te maken van de groene borders en duimpje bij een valid fieldset, zorg ik ervoor dat ik de gebruikerservaring op een positieve manier verbeter.
+Boven aan zie je stap 1/3 staan, dit laat aan de gebruiker zien hoeveel er nog komen gaat. Door dit met stappen het te laten zien maak ik gebruik van `Progressive disclosure` om de `User Experience` te verbeteren.
+### Schets / ontwerp
+![image](https://github.com/TygoWolven/Sprint11-Pleasurable-UI/assets/94455811/71359265-c008-44f9-aedd-b22d1d818028)
 
